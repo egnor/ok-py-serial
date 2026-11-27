@@ -28,11 +28,11 @@ Since 2001, [PySerial](https://www.pyserial.com/) has been the workhorse [serial
 
 The `ok-serial` library uses PySerial internally but has a revised interface:
 
-- Ports are referenced by [match strings](#port-matching) with wildcard support (eg. `RP2040` or `2e43:0226`) or, for by arbitrary `PortInfo -> bool` callables.
+- Ports are selected with [match strings](#port-matching) with wildcard support (eg. `RP2*` or `2e43:0226`), with `PortInfo -> bool` callables, or by literal device name.
 
-- I/O operations are thread safe and can be blocking, non-blocking, timeout-based, or async. Blocking operations can be cleanly interrupted. The semantics of concurrent access, partial reads/writes, interruption, I/O errors, closure, etc. are all well defined.
+- I/O operations are thread safe and include blocking, non-blocking, timeout-based, and async flavors. Blocking operations can be cleanly interrupted. Concurrent access, partial reads/writes, interruption, I/O errors, and closure have well defined semantics.
 
-- I/O buffers are limited only by memory; writes never block. (A blocking drain is available.)
+- I/O buffers are limited only by memory; writes never block. (Blocking drain is available.)
 
 - Several [port locking modes](#sharing-modes) are supported, with exclusive locking by default. _All_ of [`/var/lock/LCK..*` files](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch05s09.html), [`flock(...)`](https://linux.die.net/man/2/flock) (like PySerial), and [`TIOCEXCL`](https://man7.org/linux/man-pages/man2/TIOCEXCL.2const.html) are used (if available).
 
