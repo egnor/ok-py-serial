@@ -11,3 +11,4 @@ postinstall = "uv sync"
 
 [tasks]
 check = ["uv sync", "ruff check", "mypy", "pytest"]
+docs = ["pdoc --output-dir docs ok_serial"]

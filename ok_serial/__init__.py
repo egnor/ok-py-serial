@@ -8,6 +8,7 @@ from ok_serial._connection import (
     SerialConnection,
     SerialConnectionOptions,
     SerialControlSignals,
+    TimestampBytes,
 )
 
 from ok_serial._scan import scan_serial_ports

@@ -52,7 +52,12 @@ class SerialControlSignals:
 
 
 class TimestampBytes(bytes):
-    """Bytes received from a serial port, plus a monotonic-time stamp."""
+    """Bytes received from a serial port, plus a monotonic-time stamp.
+
+    Returned by `SerialConnection.read_sync` and `SerialConnection.read_async`.
+    You can treat this as `bytes`, but it also carries the value of
+    `time.monotonic()` when the first byte was received.
+    """
 
     monotonic_time: float
 
