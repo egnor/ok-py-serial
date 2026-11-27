@@ -1,6 +1,8 @@
 # OK serial I/O for Python &nbsp; 🔌〡〇〡〇〡🐍
 
-A Python serial port library (based on [PySerial](https://www.pyserial.com/)) with improved port discovery and I/O semantics. [(API reference)](https://egnor.github.io/ok-py-serial/)
+A Python serial port library (based on [PySerial](https://www.pyserial.com/)) with improved port discovery and I/O semantics.
+
+➡️ [API reference](https://egnor.github.io/ok-py-serial/) ⬅️
 
 Think twice before using this library! Consider something more established:
 
